@@ -1,0 +1,127 @@
+{
+    "version": "1.0.0",
+    "widgets": [
+        {
+            "uri": "lifelynk-list",
+            "name": "LifeLynk Donor List",
+            "description": "List view of registered organ donors with filtering and details",
+            "examples": [
+                {
+                    "name": "All Donors",
+                    "description": "Display all registered donors",
+                    "data": {
+                        "donors": [
+                            {
+                                "id": "D-1001",
+                                "name": "Ravi Kumar",
+                                "age": 34,
+                                "bloodGroup": "O+",
+                                "organsAvailable": ["kidney", "liver"],
+                                "hospital": "Amrita Hospital",
+                                "city": "Kochi",
+                                "status": "Available",
+                                "registeredDate": "2025-01-15"
+                            },
+                            {
+                                "id": "D-1002",
+                                "name": "Neha Thomas",
+                                "age": 29,
+                                "bloodGroup": "A+",
+                                "organsAvailable": ["liver"],
+                                "hospital": "Aster Medcity",
+                                "city": "Kochi",
+                                "status": "Available",
+                                "registeredDate": "2025-02-20"
+                            }
+                        ],
+                        "totalDonors": 2
+                    }
+                }
+            ],
+            "tags": ["list", "donors", "health"]
+        },
+        {
+            "uri": "lifelynk-map",
+            "name": "LifeLynk Donor Map",
+            "description": "Interactive map showing donor locations and availability",
+            "examples": [
+                {
+                    "name": "Donor Locations",
+                    "description": "Display all donor locations on map",
+                    "data": {
+                        "shops": [
+                            {
+                                "id": "D-1001",
+                                "name": "Ravi Kumar",
+                                "description": "O+ blood group, kidney and liver available",
+                                "address": "Amrita Hospital, Kochi",
+                                "coords": [76.3697, 9.9312],
+                                "rating": 5,
+                                "reviews": 0,
+                                "priceLevel": 1,
+                                "cuisine": ["Medical"],
+                                "hours": {"open": "24/7", "close": "24/7"},
+                                "phone": "+91-484-2852000",
+                                "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef",
+                                "specialties": ["Organ Donation"],
+                                "openNow": true
+                            },
+                            {
+                                "id": "D-1002",
+                                "name": "Neha Thomas",
+                                "description": "A+ blood group, liver available",
+                                "address": "Aster Medcity, Kochi",
+                                "coords": [76.3456, 9.9456],
+                                "rating": 5,
+                                "reviews": 0,
+                                "priceLevel": 1,
+                                "cuisine": ["Medical"],
+                                "hours": {"open": "24/7", "close": "24/7"},
+                                "phone": "+91-484-3000000",
+                                "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef",
+                                "specialties": ["Organ Donation"],
+                                "openNow": true
+                            }
+                        ],
+                        "filter": "all",
+                        "totalShops": 2
+                    }
+                }
+            ],
+            "tags": ["map", "location", "donors"]
+        },
+        {
+            "uri": "lifelynk-shop",
+            "name": "LifeLynk Donor Details",
+            "description": "Detailed information about a specific donor",
+            "examples": [
+                {
+                    "name": "Donor Detail",
+                    "description": "Show details for a specific donor",
+                    "data": {
+                        "shop": {
+                            "id": "D-1001",
+                            "name": "Ravi Kumar",
+                            "description": "34-year-old O+ donor with kidney and liver available",
+                            "address": "Amrita Hospital, Kochi",
+                            "coords": [76.3697, 9.9312],
+                            "rating": 5,
+                            "reviews": 0,
+                            "priceLevel": 1,
+                            "cuisine": ["Medical"],
+                            "hours": {"open": "24/7", "close": "24/7"},
+                            "phone": "+91-484-2852000",
+                            "website": "https://www.amritahospital.org",
+                            "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef",
+                            "specialties": ["Kidney", "Liver"],
+                            "openNow": true
+                        },
+                        "relatedShops": []
+                    }
+                }
+            ],
+            "tags": ["detail", "donor", "info"]
+        }
+    ],
+    "generatedAt": "2025-12-03T00:00:00.000Z"
+}
