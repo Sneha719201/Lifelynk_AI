@@ -1,5 +1,5 @@
 ##Contributers
-@SridharSailash for co-authoring this project
+@SridharSailash - co-author of this project
 # 🫀 LifeLynk AI
 
 ### Agentic AI-Powered Organ Transplant Coordination Platform using Model Context Protocol (MCP)
